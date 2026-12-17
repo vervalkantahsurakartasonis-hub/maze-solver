@@ -35,6 +35,7 @@ def solve(maze):
     la = 0
     lb = 0
     st = stride
+    g = grid
     while fa and fb:
         # Expand the smaller frontier by one level.
         if len(fa) <= len(fb):
